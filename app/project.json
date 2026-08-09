@@ -1,0 +1,41 @@
+{
+  "name": "team-daily-task-list-web",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/team-daily-task-list/app/src",
+  "prefix": "sigma",
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:browser",
+      "options": {
+        "outputPath": "dist/apps/team-daily-task-list-web",
+        "index": "apps/team-daily-task-list/app/src/index.html",
+        "main": "apps/team-daily-task-list/app/src/main.ts",
+        "polyfills": ["zone.js"],
+        "tsConfig": "apps/team-daily-task-list/app/tsconfig.app.json",
+        "assets": [
+          "apps/team-daily-task-list/app/src/favicon.ico",
+          {
+            "glob": "**/*",
+            "input": "apps/team-daily-task-list/app/public",
+            "output": "./"
+          }
+        ],
+        "styles": ["apps/team-daily-task-list/app/src/styles.scss"],
+        "scripts": []
+      }
+    },
+    "serve": {
+      "executor": "@angular-devkit/build-angular:dev-server",
+      "options": {
+        "buildTarget": "team-daily-task-list-web:build"
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "team-daily-task-list-web:build:production"
+        }
+      }
+    }
+  },
+  "tags": ["scope:operations", "type:app"]
+}

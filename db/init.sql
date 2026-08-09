@@ -1,0 +1,11 @@
+﻿-- Dump SQL for sigma-team-daily-task-list
+-- Prefix: sigma_team_daily_task_list_
+-- NOTE: This is a generic template. Please customize based on your application's needs.
+
+-- Example table structure (customize as needed)
+-- CREATE TABLE IF NOT EXISTS sigma_team_daily_task_list_example (
+--     id VARCHAR(36) PRIMARY KEY,
+--     name VARCHAR(255) NOT NULL,
+--     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+--     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+-- );

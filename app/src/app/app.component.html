@@ -1,0 +1,11 @@
+<sigma-app-layout
+  [title]="title"
+  [logoUrl]="logo"
+  [appsSubnav]="appsSubnav"
+  [appsDropdown]="appsDropdown"
+  [notifications]="notifications"
+  (logoutClick)="onLogout()"
+  (notificationRemove)="onNotificationRemove($event)"
+>
+  <router-outlet></router-outlet>
+</sigma-app-layout>
